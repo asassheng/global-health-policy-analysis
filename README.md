@@ -7,7 +7,7 @@
 1. 在能运行 Python 3.9 或更高版本的电脑上，把本仓库作为项目文件夹打开。在 Codex 中发送 [第一条消息](PROMPT.md)。它会读取四条原创虚构英文摘要，现场填表并生成实际文件。虚构国家名以 Example 开头，示例网址使用不可访问的 `example.invalid`。
 2. 打开 `outputs/session/phrase_frequencies.csv`，请同学找出哪两篇样例都写了禁烟短语，比较各自的分母。再打开 `outputs/session/transport_coding.csv`，沿着 `evidence_en` 检查每一项判断。
 3. 投屏追问：“Example Hills 说车站能设吸烟区，可以据此判断公交车内吗？”让学生指出原文中的 **terminals**。再看 Example Coast，逐一比较公交车和渡轮。虚构小样的参考判读在 [对照表](examples/fictional_decisions.csv)，请在学生作答后展示。
-4. [上一个课堂项目：AI 辅助采集](https://github.com/asassheng/global-health-policy-collect) 的三个模式都生成兼容 CSV。两份仓库相邻时，可把提示词第一行的文件名换成 `../global-health-policy-collect/outputs/demo/policies.csv` 练习项目间交接。先检查输入里的 source_mode 是否为 demo，再请同学找出能支持判断的原句。需要展示四类编码时，用本仓库自带的虚构练习。
+4. [上一个课堂项目：AI 辅助采集](https://github.com/asassheng/global-health-policy-collect) 的三个模式都生成兼容 CSV。两份仓库相邻时，可把提示词第一行的文件名换成 `../global-health-policy-collect/outputs/demo/policies.csv` 练习项目间交接。通过 GitHub 的 Download ZIP 解压时，采集项目的目录通常叫 global-health-policy-collect-main，此时使用 `../global-health-policy-collect-main/outputs/demo/policies.csv`。先检查输入里的 source_mode 是否为 demo，再请同学找出能支持判断的原句。需要展示四类编码时，用本仓库自带的虚构练习。
 5. 换成真实资料时，将上一个项目通过 live 或 snapshots 生成的专题 CSV 放入本地 `inputs/policies.csv`。把提示词的输入换为这个文件，将其中的输出目录统一换为 `outputs/real-session/` 后再运行。本地 `inputs/`、`outputs/` 均被 Git 忽略。
 
 ## 输入与判读
