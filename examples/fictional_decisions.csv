@@ -1,0 +1,5 @@
+country,policy_code,evidence_en,scope_note
+Example North,全面禁烟,Smoking is prohibited on all public passenger vehicles.,all 覆盖全部公共载客工具。
+Example Coast,有条件限制,Smoking is prohibited on buses. Public ferries may have designated smoking areas.,公交禁烟，公共渡轮可以设置吸烟区。
+Example Hills,无法判断,Designated smoking areas are allowed at bus terminals.,原文只写公交场站，缺少车内规定。
+Example South,明确无相关限制,No smoking restrictions apply aboard public passenger vehicles.,原文明说公共载客工具上没有吸烟限制。

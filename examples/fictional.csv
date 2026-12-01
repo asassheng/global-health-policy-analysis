@@ -1,0 +1,5 @@
+country,topic_text,url,updated_date,accessed_date,source_mode
+Example North,Smoking is prohibited on all public passenger vehicles.,https://example.invalid/north,,,demo
+Example Coast,Smoking is prohibited on buses. Public ferries may have designated smoking areas.,https://example.invalid/coast,,,demo
+Example Hills,Designated smoking areas are allowed at bus terminals.,https://example.invalid/hills,,,demo
+Example South,No smoking restrictions apply aboard public passenger vehicles.,https://example.invalid/south,,,demo
